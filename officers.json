@@ -1,0 +1,1050 @@
+[
+  {
+    "id": 1,
+    "name": "RUTHERFORD",
+    "shift": "7x3",
+    "credits": 178.0,
+    "seniority": 1.0,
+    "eligible": true
+  },
+  {
+    "id": 2,
+    "name": "BERCHIELLI",
+    "shift": "3x11",
+    "credits": 205.0,
+    "seniority": 2.0,
+    "eligible": true
+  },
+  {
+    "id": 3,
+    "name": "BAUER",
+    "shift": "11x7",
+    "credits": 296.0,
+    "seniority": 3.0,
+    "eligible": true
+  },
+  {
+    "id": 4,
+    "name": "MUSCATELLA",
+    "shift": "7x3",
+    "credits": 249.0,
+    "seniority": 4.0,
+    "eligible": true
+  },
+  {
+    "id": 5,
+    "name": "BISCOCHO",
+    "shift": "3x11",
+    "credits": 110.0,
+    "seniority": 5.0,
+    "eligible": true
+  },
+  {
+    "id": 6,
+    "name": "WHITTAKER",
+    "shift": "3x11",
+    "credits": 76.0,
+    "seniority": 6.0,
+    "eligible": true
+  },
+  {
+    "id": 7,
+    "name": "COLE-HATCHARD",
+    "shift": "7x3",
+    "credits": 61.0,
+    "seniority": 7.0,
+    "eligible": true
+  },
+  {
+    "id": 8,
+    "name": "SANCHEZ",
+    "shift": "11x7",
+    "credits": 251.0,
+    "seniority": 8.0,
+    "eligible": true
+  },
+  {
+    "id": 9,
+    "name": "SPILLMAN",
+    "shift": "7x3",
+    "credits": 0.0,
+    "seniority": 9.0,
+    "eligible": true
+  },
+  {
+    "id": 10,
+    "name": "LEATH",
+    "shift": "7x3",
+    "credits": 92.0,
+    "seniority": 10.0,
+    "eligible": true
+  },
+  {
+    "id": 11,
+    "name": "PANCHISHAK",
+    "shift": "3x11",
+    "credits": 109.0,
+    "seniority": 11.0,
+    "eligible": true
+  },
+  {
+    "id": 12,
+    "name": "PETERS",
+    "shift": "7x3",
+    "credits": 54.0,
+    "seniority": 12.0,
+    "eligible": true
+  },
+  {
+    "id": 13,
+    "name": "ORBACZ",
+    "shift": "7x3",
+    "credits": 54.0,
+    "seniority": 13.0,
+    "eligible": true
+  },
+  {
+    "id": 14,
+    "name": "ENRIGHT",
+    "shift": "3x11",
+    "credits": 265.0,
+    "seniority": 14.0,
+    "eligible": true
+  },
+  {
+    "id": 15,
+    "name": "HELCHOWSKI",
+    "shift": "7x3",
+    "credits": 228.0,
+    "seniority": 15.0,
+    "eligible": true
+  },
+  {
+    "id": 16,
+    "name": "ALVAREZ",
+    "shift": "11x7",
+    "credits": 288.0,
+    "seniority": 16.0,
+    "eligible": true
+  },
+  {
+    "id": 17,
+    "name": "PAYNE",
+    "shift": "7x3",
+    "credits": 0.0,
+    "seniority": 17.0,
+    "eligible": true
+  },
+  {
+    "id": 18,
+    "name": "MORROBEL",
+    "shift": "7x3",
+    "credits": 74.0,
+    "seniority": 18.0,
+    "eligible": true
+  },
+  {
+    "id": 19,
+    "name": "MUNSON",
+    "shift": "11x7",
+    "credits": 276.0,
+    "seniority": 19.0,
+    "eligible": true
+  },
+  {
+    "id": 20,
+    "name": "O'DELL",
+    "shift": "7x3",
+    "credits": 54.0,
+    "seniority": 20.0,
+    "eligible": true
+  },
+  {
+    "id": 21,
+    "name": "SIMURO",
+    "shift": "11x7",
+    "credits": 276.0,
+    "seniority": 21.0,
+    "eligible": true
+  },
+  {
+    "id": 22,
+    "name": "RUCKEL",
+    "shift": "7x3",
+    "credits": 228.0,
+    "seniority": 22.0,
+    "eligible": true
+  },
+  {
+    "id": 23,
+    "name": "DOSWELL",
+    "shift": "7x3",
+    "credits": 120.0,
+    "seniority": 23.0,
+    "eligible": true
+  },
+  {
+    "id": 24,
+    "name": "FREEMERMAN",
+    "shift": "7x3",
+    "credits": 33.0,
+    "seniority": 24.0,
+    "eligible": true
+  },
+  {
+    "id": 25,
+    "name": "SLADE",
+    "shift": "7x3",
+    "credits": 148.0,
+    "seniority": 25.0,
+    "eligible": true
+  },
+  {
+    "id": 26,
+    "name": "MCGUIGAN",
+    "shift": "11x7",
+    "credits": 202.0,
+    "seniority": 26.0,
+    "eligible": true
+  },
+  {
+    "id": 27,
+    "name": "VENTILLO",
+    "shift": "7x3",
+    "credits": 129.0,
+    "seniority": 27.0,
+    "eligible": true
+  },
+  {
+    "id": 28,
+    "name": "MOTTER",
+    "shift": "11x7",
+    "credits": 262.0,
+    "seniority": 28.0,
+    "eligible": true
+  },
+  {
+    "id": 29,
+    "name": "PECORARO",
+    "shift": "3x11",
+    "credits": 135.0,
+    "seniority": 29.0,
+    "eligible": true
+  },
+  {
+    "id": 30,
+    "name": "WALLACH",
+    "shift": "7x3",
+    "credits": 54.0,
+    "seniority": 30.0,
+    "eligible": true
+  },
+  {
+    "id": 31,
+    "name": "ALESSANDRINI",
+    "shift": "7x3",
+    "credits": 94.0,
+    "seniority": 31.0,
+    "eligible": true
+  },
+  {
+    "id": 32,
+    "name": "BERRETTA",
+    "shift": "7x3",
+    "credits": 108.0,
+    "seniority": 32.0,
+    "eligible": true
+  },
+  {
+    "id": 33,
+    "name": "CATINA",
+    "shift": "11x7",
+    "credits": 205.0,
+    "seniority": 33.0,
+    "eligible": true
+  },
+  {
+    "id": 34,
+    "name": "BITTS",
+    "shift": "3x11",
+    "credits": 39.0,
+    "seniority": 34.0,
+    "eligible": true
+  },
+  {
+    "id": 35,
+    "name": "MUNOZ",
+    "shift": "3x11",
+    "credits": 77.0,
+    "seniority": 35.0,
+    "eligible": true
+  },
+  {
+    "id": 36,
+    "name": "JOSE",
+    "shift": "7x3",
+    "credits": 173.0,
+    "seniority": 36.0,
+    "eligible": true
+  },
+  {
+    "id": 37,
+    "name": "GALLAGHER",
+    "shift": "7x3",
+    "credits": 58.0,
+    "seniority": 37.0,
+    "eligible": true
+  },
+  {
+    "id": 38,
+    "name": "MEDAGLIA",
+    "shift": "3x11",
+    "credits": 247.0,
+    "seniority": 38.0,
+    "eligible": true
+  },
+  {
+    "id": 39,
+    "name": "VIGNOLA, M",
+    "shift": "7x3",
+    "credits": 235.0,
+    "seniority": 39.0,
+    "eligible": true
+  },
+  {
+    "id": 40,
+    "name": "CARNEY",
+    "shift": "7x3",
+    "credits": 74.0,
+    "seniority": 40.0,
+    "eligible": true
+  },
+  {
+    "id": 41,
+    "name": "LORUSSO",
+    "shift": "7x3",
+    "credits": 72.0,
+    "seniority": 41.0,
+    "eligible": true
+  },
+  {
+    "id": 42,
+    "name": "BARDIO, R",
+    "shift": "3x11",
+    "credits": 105.0,
+    "seniority": 42.0,
+    "eligible": true
+  },
+  {
+    "id": 43,
+    "name": "LINDEMANN",
+    "shift": "7x3",
+    "credits": 0.0,
+    "seniority": 43.0,
+    "eligible": true
+  },
+  {
+    "id": 44,
+    "name": "LESTRANGE",
+    "shift": "3x11",
+    "credits": 42.0,
+    "seniority": 44.0,
+    "eligible": true
+  },
+  {
+    "id": 45,
+    "name": "MARTINEZ, D",
+    "shift": "11x7",
+    "credits": 147.0,
+    "seniority": 45.0,
+    "eligible": true
+  },
+  {
+    "id": 46,
+    "name": "SHERRY",
+    "shift": "7x3",
+    "credits": 189.0,
+    "seniority": 46.0,
+    "eligible": true
+  },
+  {
+    "id": 47,
+    "name": "CHEMEROV",
+    "shift": "3x11",
+    "credits": 224.0,
+    "seniority": 47.0,
+    "eligible": true
+  },
+  {
+    "id": 48,
+    "name": "JENNINGS",
+    "shift": "3x11",
+    "credits": 105.0,
+    "seniority": 48.0,
+    "eligible": true
+  },
+  {
+    "id": 49,
+    "name": "PROFENNA",
+    "shift": "7x3",
+    "credits": 232.0,
+    "seniority": 49.0,
+    "eligible": true
+  },
+  {
+    "id": 50,
+    "name": "AUGUSTONI, N.",
+    "shift": "7x3",
+    "credits": 186.0,
+    "seniority": 50.0,
+    "eligible": true
+  },
+  {
+    "id": 51,
+    "name": "RICKLI",
+    "shift": "3x11",
+    "credits": 0.0,
+    "seniority": 51.0,
+    "eligible": true
+  },
+  {
+    "id": 52,
+    "name": "EZELL",
+    "shift": "7x3",
+    "credits": 81.0,
+    "seniority": 52.0,
+    "eligible": true
+  },
+  {
+    "id": 53,
+    "name": "ROMAN",
+    "shift": "3x11",
+    "credits": 147.0,
+    "seniority": 53.0,
+    "eligible": true
+  },
+  {
+    "id": 54,
+    "name": "SPENCER",
+    "shift": "7x3",
+    "credits": 94.0,
+    "seniority": 54.0,
+    "eligible": true
+  },
+  {
+    "id": 55,
+    "name": "MISURDA",
+    "shift": "7x3",
+    "credits": 48.0,
+    "seniority": 55.0,
+    "eligible": true
+  },
+  {
+    "id": 56,
+    "name": "STARKEY",
+    "shift": "7x3",
+    "credits": 230.0,
+    "seniority": 56.0,
+    "eligible": true
+  },
+  {
+    "id": 57,
+    "name": "WHITBECK",
+    "shift": "3x11",
+    "credits": 47.0,
+    "seniority": 57.0,
+    "eligible": true
+  },
+  {
+    "id": 58,
+    "name": "FIGUEROA",
+    "shift": "7x3",
+    "credits": 64.0,
+    "seniority": 58.0,
+    "eligible": true
+  },
+  {
+    "id": 59,
+    "name": "LIBRIZZI",
+    "shift": "3x11",
+    "credits": 56.0,
+    "seniority": 59.0,
+    "eligible": true
+  },
+  {
+    "id": 60,
+    "name": "NELSON, R",
+    "shift": "11x7",
+    "credits": 73.0,
+    "seniority": 60.0,
+    "eligible": true
+  },
+  {
+    "id": 61,
+    "name": "BARBERIS",
+    "shift": "3x11",
+    "credits": 39.0,
+    "seniority": 61.0,
+    "eligible": true
+  },
+  {
+    "id": 62,
+    "name": "BASSO",
+    "shift": "7x3",
+    "credits": 200.0,
+    "seniority": 62.0,
+    "eligible": true
+  },
+  {
+    "id": 63,
+    "name": "CLERVEAUX",
+    "shift": "11x7",
+    "credits": 97.0,
+    "seniority": 63.0,
+    "eligible": true
+  },
+  {
+    "id": 64,
+    "name": "VIGNOLA, S",
+    "shift": "3x11",
+    "credits": 141.0,
+    "seniority": 64.0,
+    "eligible": true
+  },
+  {
+    "id": 65,
+    "name": "SULLIVAN, M",
+    "shift": "7x3",
+    "credits": 225.0,
+    "seniority": 65.0,
+    "eligible": true
+  },
+  {
+    "id": 66,
+    "name": "WILLIAMS, L",
+    "shift": "7x3",
+    "credits": 92.0,
+    "seniority": 66.0,
+    "eligible": true
+  },
+  {
+    "id": 67,
+    "name": "FRIZALONE",
+    "shift": "11x7",
+    "credits": 274.0,
+    "seniority": 67.0,
+    "eligible": true
+  },
+  {
+    "id": 68,
+    "name": "GUGLIELMO",
+    "shift": "7x3",
+    "credits": 70.0,
+    "seniority": 68.0,
+    "eligible": true
+  },
+  {
+    "id": 69,
+    "name": "DALY",
+    "shift": "3x11",
+    "credits": 47.0,
+    "seniority": 69.0,
+    "eligible": true
+  },
+  {
+    "id": 70,
+    "name": "LASPINA",
+    "shift": "11x7",
+    "credits": 272.0,
+    "seniority": 70.0,
+    "eligible": true
+  },
+  {
+    "id": 71,
+    "name": "COLLAZUOL",
+    "shift": "7x3",
+    "credits": 99.0,
+    "seniority": 71.0,
+    "eligible": true
+  },
+  {
+    "id": 72,
+    "name": "WINGATE",
+    "shift": "3x11",
+    "credits": 67.0,
+    "seniority": 72.0,
+    "eligible": true
+  },
+  {
+    "id": 73,
+    "name": "RADICE",
+    "shift": "7x3",
+    "credits": 41.0,
+    "seniority": 73.0,
+    "eligible": true
+  },
+  {
+    "id": 74,
+    "name": "CARTER",
+    "shift": "11x7",
+    "credits": 271.0,
+    "seniority": 74.0,
+    "eligible": true
+  },
+  {
+    "id": 75,
+    "name": "CHEMBOLA",
+    "shift": "7x3",
+    "credits": 77.0,
+    "seniority": 75.0,
+    "eligible": true
+  },
+  {
+    "id": 76,
+    "name": "PRINCE",
+    "shift": "7x3",
+    "credits": 7.0,
+    "seniority": 76.0,
+    "eligible": true
+  },
+  {
+    "id": 77,
+    "name": "MONDESIR",
+    "shift": "3x11",
+    "credits": 104.0,
+    "seniority": 77.0,
+    "eligible": true
+  },
+  {
+    "id": 78,
+    "name": "JOCELYN",
+    "shift": "7x3",
+    "credits": 73.0,
+    "seniority": 78.0,
+    "eligible": true
+  },
+  {
+    "id": 79,
+    "name": "RESIGNAC",
+    "shift": "3x11",
+    "credits": 117.0,
+    "seniority": 79.0,
+    "eligible": true
+  },
+  {
+    "id": 80,
+    "name": "SCICHILONE",
+    "shift": "3x11",
+    "credits": 57.0,
+    "seniority": 80.0,
+    "eligible": true
+  },
+  {
+    "id": 81,
+    "name": "JIMENEZ",
+    "shift": "11x7",
+    "credits": 243.0,
+    "seniority": 81.0,
+    "eligible": true
+  },
+  {
+    "id": 82,
+    "name": "JEAN-MARIE",
+    "shift": "7x3",
+    "credits": 65.0,
+    "seniority": 82.0,
+    "eligible": true
+  },
+  {
+    "id": 83,
+    "name": "PEREZ",
+    "shift": "7x3",
+    "credits": 73.0,
+    "seniority": 83.0,
+    "eligible": true
+  },
+  {
+    "id": 84,
+    "name": "GONZALEZ",
+    "shift": "11x7",
+    "credits": 249.0,
+    "seniority": 84.0,
+    "eligible": true
+  },
+  {
+    "id": 85,
+    "name": "SIMS",
+    "shift": "7x3",
+    "credits": 88.0,
+    "seniority": 85.0,
+    "eligible": true
+  },
+  {
+    "id": 86,
+    "name": "REYNOLDS",
+    "shift": "3x11",
+    "credits": 88.0,
+    "seniority": 86.0,
+    "eligible": true
+  },
+  {
+    "id": 87,
+    "name": "CAMACHO",
+    "shift": "7x3",
+    "credits": 50.0,
+    "seniority": 87.0,
+    "eligible": true
+  },
+  {
+    "id": 88,
+    "name": "FAIRCLOUGH",
+    "shift": "3x11",
+    "credits": 92.0,
+    "seniority": 88.0,
+    "eligible": true
+  },
+  {
+    "id": 89,
+    "name": "ROSS",
+    "shift": "3x11",
+    "credits": 133.0,
+    "seniority": 89.0,
+    "eligible": true
+  },
+  {
+    "id": 90,
+    "name": "ZAMOR, N.",
+    "shift": "3x11",
+    "credits": 101.0,
+    "seniority": 90.0,
+    "eligible": true
+  },
+  {
+    "id": 91,
+    "name": "GIBSON",
+    "shift": "3x11",
+    "credits": 93.0,
+    "seniority": 91.0,
+    "eligible": true
+  },
+  {
+    "id": 92,
+    "name": "JAMIESON",
+    "shift": "7x3",
+    "credits": 67.0,
+    "seniority": 92.0,
+    "eligible": true
+  },
+  {
+    "id": 93,
+    "name": "CATIN",
+    "shift": "3x11",
+    "credits": 48.0,
+    "seniority": 93.0,
+    "eligible": true
+  },
+  {
+    "id": 94,
+    "name": "BULLOCK",
+    "shift": "11x7",
+    "credits": 48.0,
+    "seniority": 94.0,
+    "eligible": true
+  },
+  {
+    "id": 95,
+    "name": "ZAMOR, C.",
+    "shift": "11x7",
+    "credits": 101.0,
+    "seniority": 95.0,
+    "eligible": true
+  },
+  {
+    "id": 96,
+    "name": "MORINA",
+    "shift": "3x11",
+    "credits": 40.0,
+    "seniority": 96.0,
+    "eligible": true
+  },
+  {
+    "id": 97,
+    "name": "QUINONES",
+    "shift": "3x11",
+    "credits": 178.0,
+    "seniority": 97.0,
+    "eligible": true
+  },
+  {
+    "id": 98,
+    "name": "CELME",
+    "shift": "3x11",
+    "credits": 71.0,
+    "seniority": 98.0,
+    "eligible": true
+  },
+  {
+    "id": 99,
+    "name": "MICHEL",
+    "shift": "7x3",
+    "credits": 67.0,
+    "seniority": 99.0,
+    "eligible": true
+  },
+  {
+    "id": 100,
+    "name": "FINNEN",
+    "shift": "7x3",
+    "credits": 101.0,
+    "seniority": 100.0,
+    "eligible": true
+  },
+  {
+    "id": 101,
+    "name": "VASQUEZ",
+    "shift": "7x3",
+    "credits": 88.0,
+    "seniority": 101.0,
+    "eligible": true
+  },
+  {
+    "id": 102,
+    "name": "MARTIN",
+    "shift": "7x3",
+    "credits": 52.0,
+    "seniority": 102.0,
+    "eligible": true
+  },
+  {
+    "id": 103,
+    "name": "CUNNINGHAM",
+    "shift": "11x7",
+    "credits": 45.0,
+    "seniority": 103.0,
+    "eligible": true
+  },
+  {
+    "id": 104,
+    "name": "DOORLEY",
+    "shift": "3x11",
+    "credits": 63.0,
+    "seniority": 104.0,
+    "eligible": true
+  },
+  {
+    "id": 105,
+    "name": "SOKOLOWSKI",
+    "shift": "11x7",
+    "credits": 223.0,
+    "seniority": 105.0,
+    "eligible": true
+  },
+  {
+    "id": 106,
+    "name": "HENDRICKSON",
+    "shift": "11x7",
+    "credits": 223.0,
+    "seniority": 106.0,
+    "eligible": true
+  },
+  {
+    "id": 107,
+    "name": "BETANCES",
+    "shift": "11x7",
+    "credits": 120.0,
+    "seniority": 107.0,
+    "eligible": true
+  },
+  {
+    "id": 108,
+    "name": "BARDIO, S",
+    "shift": "11x7",
+    "credits": 86.0,
+    "seniority": 108.0,
+    "eligible": true
+  },
+  {
+    "id": 109,
+    "name": "HOUSMAN",
+    "shift": "3x11",
+    "credits": 51.0,
+    "seniority": 109.0,
+    "eligible": true
+  },
+  {
+    "id": 110,
+    "name": "BARRIENTOS",
+    "shift": "7x3",
+    "credits": 53.0,
+    "seniority": 110.0,
+    "eligible": true
+  },
+  {
+    "id": 111,
+    "name": "LOPEZ, A",
+    "shift": "3x11",
+    "credits": 36.0,
+    "seniority": 111.0,
+    "eligible": true
+  },
+  {
+    "id": 112,
+    "name": "BENJAMIN",
+    "shift": "7x3",
+    "credits": 34.0,
+    "seniority": 112.0,
+    "eligible": true
+  },
+  {
+    "id": 113,
+    "name": "BICKNELL",
+    "shift": "3x11",
+    "credits": 3.0,
+    "seniority": 113.0,
+    "eligible": true
+  },
+  {
+    "id": 114,
+    "name": "BETHEA",
+    "shift": "3x11",
+    "credits": 3.0,
+    "seniority": 114.0,
+    "eligible": true
+  },
+  {
+    "id": 115,
+    "name": "FEDOROWSKI",
+    "shift": "3x11",
+    "credits": 6.0,
+    "seniority": 115.0,
+    "eligible": true
+  },
+  {
+    "id": 116,
+    "name": "TSCHUDY",
+    "shift": "3x11",
+    "credits": 3.0,
+    "seniority": 116.0,
+    "eligible": true
+  },
+  {
+    "id": 117,
+    "name": "JANELLI",
+    "shift": "3x11",
+    "credits": 3.0,
+    "seniority": 117.0,
+    "eligible": true
+  },
+  {
+    "id": 118,
+    "name": "DELVA",
+    "shift": "3x11",
+    "credits": 3.0,
+    "seniority": 118.0,
+    "eligible": true
+  },
+  {
+    "id": 119,
+    "name": "CAPUTO",
+    "shift": "3x11",
+    "credits": 3.0,
+    "seniority": 119.0,
+    "eligible": true
+  },
+  {
+    "id": 120,
+    "name": "EVANS",
+    "shift": "3x11",
+    "credits": 2.0,
+    "seniority": 120.0,
+    "eligible": true
+  },
+  {
+    "id": 121,
+    "name": "MAGLARAS",
+    "shift": "3x11",
+    "credits": 4.0,
+    "seniority": 121.0,
+    "eligible": true
+  },
+  {
+    "id": 122,
+    "name": "ARRIETTA",
+    "shift": "3x11",
+    "credits": 4.0,
+    "seniority": 122.0,
+    "eligible": true
+  },
+  {
+    "id": 123,
+    "name": "FRASCONE",
+    "shift": "11x7",
+    "credits": 5.0,
+    "seniority": 123.0,
+    "eligible": true
+  },
+  {
+    "id": 124,
+    "name": "CORRY",
+    "shift": "11x7",
+    "credits": 7.0,
+    "seniority": 124.0,
+    "eligible": true
+  },
+  {
+    "id": 125,
+    "name": "MALIZIA",
+    "shift": "11x7",
+    "credits": 10.0,
+    "seniority": 125.0,
+    "eligible": true
+  },
+  {
+    "id": 126,
+    "name": "MONTALVO",
+    "shift": "7x3",
+    "credits": 0.0,
+    "seniority": 126.0,
+    "eligible": true
+  },
+  {
+    "id": 127,
+    "name": "BARRIOS",
+    "shift": "7x3",
+    "credits": 0.0,
+    "seniority": 127.0,
+    "eligible": true
+  },
+  {
+    "id": 128,
+    "name": "GRIM",
+    "shift": "3x11",
+    "credits": 0.0,
+    "seniority": 128.0,
+    "eligible": true
+  },
+  {
+    "id": 129,
+    "name": "DIDIO",
+    "shift": "3x11",
+    "credits": 0.0,
+    "seniority": 129.0,
+    "eligible": true
+  },
+  {
+    "id": 130,
+    "name": "HAUTAU",
+    "shift": "7x3",
+    "credits": 0.0,
+    "seniority": 130.0,
+    "eligible": true
+  },
+  {
+    "id": 131,
+    "name": "McDONNELL",
+    "shift": "7x3",
+    "credits": 0.0,
+    "seniority": 131.0,
+    "eligible": true
+  }
+]
